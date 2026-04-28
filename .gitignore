@@ -1,0 +1,7 @@
+*/**/__pycache__
+.history
+.env
+.claude
+data/logs
+data/raw
+data/parsed
